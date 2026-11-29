@@ -554,3 +554,26 @@ fieldset.is-invalid { border-color: #b91c1c; }
 #newsletter-status.success { color: #166534; }
 .field-error + .field-error { margin-top: 0; }
 fieldset + .field-error { margin-bottom: var(--space-3); }
+
+.catalog-status {
+  margin: var(--space-1) 0;
+  padding: var(--space-1) var(--space-2);
+  color: var(--color-muted);
+  font-weight: 700;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+.catalog-status.loading { color: #1e40af; background: #dbeafe; border-color: #93c5fd; }
+.catalog-status.success { color: #166534; background: #dcfce7; border-color: #86efac; }
+.catalog-status.error   { color: #991b1b; background: #fee2e2; border-color: #fca5a5; }
+
+#produk-ringkasan { color: var(--color-muted); margin: var(--space-1) 0; }
+
+#produk-dinamis .product-card {
+  gap: var(--space-1);
+  margin-block: 0;
+}
+#produk-dinamis .product-card h3,
+#produk-dinamis .product-card p { margin: 0; }
+#produk-dinamis .product-card .price { margin-top: var(--space-1); }

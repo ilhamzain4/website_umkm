@@ -1,0 +1,56 @@
+[
+  {
+    "id": "latte-caramel",
+    "name": "Latte Caramel",
+    "category": "Kopi",
+    "price": 25000,
+    "stock": 12,
+    "featured": true,
+    "description": "Espresso dan susu segar dengan saus karamel, ditutup whipped cream."
+  },
+  {
+    "id": "matcha-latte",
+    "name": "Matcha Latte",
+    "category": "Non-kopi",
+    "price": 24000,
+    "stock": 9,
+    "featured": false,
+    "description": "Matcha dikocok halus dengan susu dingin, pahitnya lembut."
+  },
+  {
+    "id": "cappuccino",
+    "name": "Cappuccino",
+    "category": "Kopi",
+    "price": 22000,
+    "stock": 4,
+    "featured": false,
+    "description": "Espresso dengan susu dan busa susu tebal, disajikan panas."
+  },
+  {
+    "id": "cafe-latte",
+    "name": "Cafe Latte",
+    "category": "Kopi",
+    "price": 21000,
+    "stock": 15,
+    "featured": false,
+    "description": "Perpaduan espresso dan susu segar yang lembut dan creamy."
+  },
+  {
+    "id": "butterscotch",
+    "name": "Butterscotch",
+    "category": "Kopi",
+    "price": 20000,
+    "stock": 3,
+    "featured": true,
+    "description": "Kopi susu dengan karamel butterscotch dan taburan gula aren."
+  },
+  {
+    "id": "ice-americano",
+    "name": "Ice Americano",
+    "category": "Kopi",
+    "price": 18000,
+    "stock": 0,
+    "featured": false,
+    "description": "Espresso dengan air dingin dan es batu, ringan dan beraroma kuat."
+  }
+]

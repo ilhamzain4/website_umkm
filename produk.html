@@ -7,7 +7,7 @@
     <title>Produk Kopi Inz - Website UMKM</title>
     <link rel="stylesheet" href="css/style.css" />
     <link rel="icon" type="image/png" href="assets/images/favicon_rmv.png" />
-    <script src="js/app.js" defer></script>
+    <script type="module" src="js/catalog-api.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -40,9 +40,10 @@
       <section class="product-section" aria-labelledby="produk-dinamis-title">
         <div class="section-heading">
           <p class="eyebrow">Katalog</p>
-          <h2 id="produk-dinamis-title">Produk dari Data Lokal</h2>
-          <p id="produk-status" class="produk-status">Produk belum dimuat.</p>
-          <p id="produk-unggulan">Produk unggulan akan ditentukan melalui JavaScript.</p>
+          <h2 id="produk-dinamis-title">Katalog Produk Kopi Inz</h2>
+          <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+          <p id="produk-ringkasan">Menunggu data produk.</p>
+          <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
         </div>
 
         <div class="filter-bar" role="group" aria-label="Filter kategori produk">
@@ -52,7 +53,7 @@
           <button type="button" class="filter-button" data-filter="Bundling">Bundling</button>
         </div>
 
-        <div id="produk-grid" class="product-grid" aria-live="polite"></div>
+        <div id="produk-dinamis" class="js-product-grid" aria-live="polite"></div>
       </section>
 
       <section aria-labelledby="kategori-title">
